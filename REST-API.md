@@ -12,11 +12,13 @@ const data = {
     cart: [
         {
             productId: 1,
-            amount: 2
+            amount: 2,
+            checked: true
         },
         {
             productId: 3,
-            amount: 8
+            amount: 8,
+            checked: false
         }
     ]
 }
