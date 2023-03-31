@@ -70,7 +70,7 @@ Overwrites cart of the user which JWT session takoen is passed.
 ### axios
 ```
 const data = {
-    cart: [
+    newCart: [
         {
             productId: 3,
             amount: 8,
