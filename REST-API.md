@@ -25,7 +25,6 @@ const data = {
 
 axios.post('host/api/v1/user/signup', data)
 ```
-
 ***
 ## /api/v1/user/remove-account
 Removes user account after sending credentials and JWT session token.
@@ -66,8 +65,30 @@ const config = {
 
 axios.post('host/api/v1/user/change-user-data', data, config)
 ```
+## /api/v1/user/update-cart
+Overwrites cart of the user which JWT session takoen is passed.
+### axios
+```
+const data = {
+    cart: [
+        {
+            productId: 3,
+            amount: 8,
+            checked: false
+        }
+    ]
+}
 
-******
+const config = {
+    headers: {
+        'x-access-tokens': 'token returned in login endpoint'
+    }
+}
+
+axios.post('host/api/v1/user/update-cart', data, config)
+```
+***
+***
 ## /api/v1/user/my-offers
 Does not need external data. Will return offerts created by user which JWT token is send in request.
 ### axios
