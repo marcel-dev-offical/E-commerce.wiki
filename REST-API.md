@@ -209,9 +209,9 @@ Returns offers based on given parameters.
 ### axios
 ```
 const data = {
-    amount = 10, // default 16
-    sortBy = 'buyCount', // ['id', 'price', 'title', 'buyCount'] default id
-    order = 'asc' // (ascending, descending) default desc
+    amount: 10, // default 16
+    sortBy: 'buyCount', // ['id', 'price', 'title', 'buyCount'] default id
+    order: 'asc' // (ascending, descending) default desc
 }
 
 axios.post('host/api/v1/offer/get', data)
@@ -222,7 +222,7 @@ Returns offers from list of offers id.
 ### axios
 ```
 const data = {
-    list = [1, 4, 16]
+    list: [1, 4, 16]
 }
 
 axios.post('host/api/v1/offer/get', data)
