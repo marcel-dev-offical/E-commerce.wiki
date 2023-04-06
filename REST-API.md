@@ -88,6 +88,38 @@ const config = {
 axios.post('host/api/v1/user/update-cart', data, config)
 ```
 ***
+## /api/v1/user/update-cart
+Buys product from cart or single offert and creates transaction betwen two parties.
+### axios
+```
+const data = {
+    list: [
+        {
+            productId: 0,
+            amount: 6
+        },
+        {
+            productId: 3,
+            amount: 1
+        }
+    ],
+    buyNow: false,
+    firstname: 'Joe',
+    lastname: 'Doe',
+    country: PL,
+    address: strasse,
+    postcode: 91-381,
+    phonenumber: 0 // 0 by defaut mean none
+}
+
+const config = {
+    headers: {
+        'x-access-tokens': 'token returned in login endpoint'
+    }
+}
+
+axios.post('host/api/v1/user/buy', data, config)
+```
 ***
 ## /api/v1/user/my-offers
 Does not need external data. Will return offerts created by user which JWT token is send in request.
