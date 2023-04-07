@@ -88,7 +88,7 @@ const config = {
 axios.post('host/api/v1/user/update-cart', data, config)
 ```
 ***
-## /api/v1/user/update-cart
+## /api/v1/user/buy
 Buys product from cart or single offert and creates transaction betwen two parties.
 ### axios
 ```
