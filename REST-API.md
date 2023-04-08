@@ -242,6 +242,7 @@ Returns offers based on given parameters.
 ```
 const data = {
     amount: 10, // default 16
+    offset: 16, // default 0
     sortBy: 'buyCount', // ['id', 'price', 'title', 'buyCount'] default id
     order: 'asc' // (ascending, descending) default desc
 }
