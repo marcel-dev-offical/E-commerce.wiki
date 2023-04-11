@@ -52,7 +52,7 @@ Replace user data (email, password, firstname, lastname and password) after pass
 const data = {
     email: 'john.doenberg@example.com',
     oldPassword: "p@ssw0rd",
-    newPassword: "passwd1234",
+    newPassword: "passwd1234", // optional if not passed password will not change
     firstname: 'john',
     lastname: 'doenberg'
 }
